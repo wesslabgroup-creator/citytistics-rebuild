@@ -1,0 +1,9 @@
+[build]
+  command = &quot;npm run build&quot;
+  functions = &quot;.netlify/functions&quot;
+  publish = &quot;build&quot;
+
+[[redirects]]
+  from = &quot;/*&quot;
+  to = &quot;/index.html&quot;
+  status = 200
